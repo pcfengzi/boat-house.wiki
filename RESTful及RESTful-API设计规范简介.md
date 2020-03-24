@@ -157,38 +157,38 @@ food表中的category\_id是一个外键，用来和food\_category表关联，�
 
 GET /v1/categorys
 
-1. 分页获取菜品分类信息（url中带参数，实际url可能是这样子/v1/categorys?page=1&amp;size=10）
+2. 分页获取菜品分类信息（url中带参数，实际url可能是这样子/v1/categorys?page=1&amp;size=10）
 
 GET /v1/categorys 参数列表中接收page,size
 
-1. 获取指定菜品分类的信息(其中{cid}是一个url参数，指定获得单个资源，实际请求时url可能是这样子的 /v1/categorys/1)
+3. 获取指定菜品分类的信息(其中{cid}是一个url参数，指定获得单个资源，实际请求时url可能是这样子的 /v1/categorys/1)
 
 GET /v1/categorys/{cid}
 
-1. 添加菜品分类信息(创建用POST)
+4. 添加菜品分类信息(创建用POST)
 
 POST /v1/categorys 参数列表中可以用一个对象接收参数{categoryName:&quot;&quot;,address:&quot;&quot;}
 
-1. 修改某个菜品分类信息（全量更新，用PUT）
+5. 修改某个菜品分类信息（全量更新，用PUT）
 
 PUT /v1/categorys/{cid} 参数列表中可以用一个对象接收参数{categoryName:&quot;&quot;,address:&quot;&quot;}
 
-1. 修改某个菜品分类所在的地址（只更新部分内容,用PATCH）
+6. 修改某个菜品分类所在的地址（只更新部分内容,用PATCH）
 
 PATCH /v1/categorys/{cid} 参数列表接收参数address
 
-1. 删除某个菜品分类信息（删除用DELETE）
+7. 删除某个菜品分类信息（删除用DELETE）
 
 DELETE /v1/categorys/{cid}
 
-1. 删除所有菜品分类信息
+8. 删除所有菜品分类信息
 
 DELETE /v1/categorys
 
-1. 获取某个菜品分类下的所有菜品信息（表现层级关系）
+9. 获取某个菜品分类下的所有菜品信息（表现层级关系）
 
 GET /v1/categorys/{cid}/foods
 
-1. 获取某个菜品分类下的某只菜品信息（表现层级关系）
+10. 获取某个菜品分类下的某只菜品信息（表现层级关系）
 
 GET /v1/categorys/{cid}/foods/{fid}
